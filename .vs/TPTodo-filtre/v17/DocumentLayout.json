@@ -1,0 +1,446 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\logs\\log.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\logs\\log.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\tptodo-filtre.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\tptodo-filtre.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\filtres\\authfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\filtres\\authfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\views\\todos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\views\\todos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\views\\todos\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\views\\todos\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\viewmodels\\todovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\viewmodels\\todovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\services\\todoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\services\\todoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\services\\sessionmanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\services\\sessionmanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\services\\itodoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\services\\itodoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\services\\isessionmanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\services\\isessionmanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\models\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\models\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\mappers\\todomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\mappers\\todomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\filtres\\rolefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\filtres\\rolefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\filtres\\logfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\filtres\\logfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\controllers\\themecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\controllers\\themecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\views\\todos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\views\\todos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\enums\\statut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\enums\\statut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|c:\\users\\pc\\source\\repos\\tptodo-filtre\\tptodo-filtre\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB17113E-42E9-4CDD-A13A-98CBE7721495}|TPTodo-filtre\\TPTodo-filtre.csproj|solutionrelative:tptodo-filtre\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ISessionManagerService.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Services\\ISessionManagerService.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Services\\ISessionManagerService.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Services\\ISessionManagerService.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Services\\ISessionManagerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T22:42:56.668Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TPTodo-filtre.csproj",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\TPTodo-filtre.csproj",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\TPTodo-filtre.csproj",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\TPTodo-filtre.csproj",
+              "RelativeToolTip": "TPTodo-filtre\\TPTodo-filtre.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-08T22:41:00.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "log.txt",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Logs\\log.txt",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Logs\\log.txt",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Logs\\log.txt",
+              "RelativeToolTip": "TPTodo-filtre\\Logs\\log.txt",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-10T16:33:48.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthFilter.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Filtres\\AuthFilter.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Filtres\\AuthFilter.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Filtres\\AuthFilter.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Filtres\\AuthFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T22:59:13.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Program.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Program.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Program.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T22:11:08.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "TPTodo-filtre\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T15:24:34.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TPTodo-filtre\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T22:34:23.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "TPTodo-filtre\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T22:24:35.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "TPTodo-filtre\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T16:19:21.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Views\\Login\\Index.cshtml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "TPTodo-filtre\\Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T23:47:15.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TodoVM.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\ViewModels\\TodoVM.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\ViewModels\\TodoVM.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\ViewModels\\TodoVM.cs",
+              "RelativeToolTip": "TPTodo-filtre\\ViewModels\\TodoVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T22:17:14.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Todos\\Add.cshtml",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Views\\Todos\\Add.cshtml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Todos\\Add.cshtml",
+              "RelativeToolTip": "TPTodo-filtre\\Views\\Todos\\Add.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T22:27:39.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Todos\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Views\\Todos\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Todos\\Edit.cshtml",
+              "RelativeToolTip": "TPTodo-filtre\\Views\\Todos\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T23:17:47.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TodoService.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Services\\TodoService.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Services\\TodoService.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Services\\TodoService.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Services\\TodoService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowCEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T23:25:52.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SessionManagerService.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Services\\SessionManagerService.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Services\\SessionManagerService.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Services\\SessionManagerService.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Services\\SessionManagerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T22:43:27.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ITodoService.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Services\\ITodoService.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Services\\ITodoService.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Services\\ITodoService.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Services\\ITodoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T23:23:51.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Todo.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Models\\Todo.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Models\\Todo.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Models\\Todo.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Models\\Todo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T22:20:09.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TodoMapper.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Mappers\\TodoMapper.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Mappers\\TodoMapper.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Mappers\\TodoMapper.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Mappers\\TodoMapper.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwBUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T22:41:39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RoleFilter.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Filtres\\RoleFilter.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Filtres\\RoleFilter.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Filtres\\RoleFilter.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Filtres\\RoleFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T23:42:03.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LogFilter.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Filtres\\LogFilter.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Filtres\\LogFilter.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Filtres\\LogFilter.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Filtres\\LogFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T23:00:24.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TodosController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Controllers\\TodosController.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Controllers\\TodosController.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Controllers\\TodosController.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Controllers\\TodosController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T22:17:57.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ThemeController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Controllers\\ThemeController.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Controllers\\ThemeController.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Controllers\\ThemeController.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Controllers\\ThemeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T23:04:15.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:56:53.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Todos\\Index.cshtml",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Views\\Todos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Views\\Todos\\Index.cshtml",
+              "RelativeToolTip": "TPTodo-filtre\\Views\\Todos\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T22:44:51.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Statut.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Enums\\Statut.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Enums\\Statut.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Enums\\Statut.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Enums\\Statut.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T22:14:49.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "TPTodo-filtre\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\TPTodo-filtre\\TPTodo-filtre\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "TPTodo-filtre\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T22:26:44.465Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

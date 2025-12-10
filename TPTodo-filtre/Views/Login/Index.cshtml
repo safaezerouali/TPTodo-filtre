@@ -1,0 +1,15 @@
+﻿<h2>Login</h2>
+
+<form method="post" asp-action="Connect">
+    <label>Nom d'utilisateur :</label>
+    <input type="text" name="username" class="form-control" required />
+
+    <label>Choisissez votre rôle :</label>
+    <select name="role" class="form-control">
+        <option value="user">Utilisateur</option>
+        <option value="admin">Administrateur</option>
+    </select>
+
+    <br />
+    <button type="submit" class="btn btn-primary">Se connecter</button>
+</form>
